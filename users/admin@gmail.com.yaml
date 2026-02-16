@@ -1,0 +1,7 @@
+super: true
+id: 1cb701ae-ed89-418c-9fdb-98b471543cfd
+password_hash: $2y$12$kVp8N8tD7E4ERajJLPXuue/pjZTdt.r6OEZv9wJch9od7xARlqde6
+preferences:
+  collections:
+    pages:
+      view: tree
